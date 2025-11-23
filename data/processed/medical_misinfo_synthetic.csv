@@ -1,0 +1,4 @@
+id,text,label,source_url,source_type,peer_reviewed,journal_index,citation_count,has_citations,guideline_match,author_reputation,created_at,text_clean
+1,Drinking concentrated bleach cures COVID-19.,misinformation,synthetic://fake_bleach,blog,0,none,0,0,0.0,0.1,2023-01-01,drinking concentrated bleach cures covid-19.
+2,Randomized trials show mRNA vaccines reduce hospitalization risk.,verified,https://www.nejm.org/,journal,1,Q1,24,1,0.95,0.9,2022-11-10,randomized trials show mrna vaccines reduce hospitalization risk.
+3,Kadha boosts immunity but should not replace vaccines.,uncertain,synthetic://kadha_claim,news,0,none,2,1,0.6,0.5,2023-03-05,kadha boosts immunity but should not replace vaccines.
